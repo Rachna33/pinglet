@@ -6,7 +6,7 @@
 <p>real-time chatting web-app</p>
 &nbsp;
 
-🚀 **link:** 
+🚀 **link:**  https://frontend-virid-one-43.vercel.app/
 
 &nbsp;
 
