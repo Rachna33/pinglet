@@ -1,16 +1,22 @@
 
 
-<img width="500" height="259" alt="download" src="https://github.com/user-attachments/assets/c2efe5a2-e2d3-4a38-ac67-530fb8c6430f" />
-
-# pinglet
-<p>real-time chatting web-app</p>
-&nbsp;
-
-🚀 **link:**  https://frontend-virid-one-43.vercel.app/
+<h1 align="">pinglet</h1>
 
 &nbsp;
 
-## ⭐ Key Features
+<p align="center">
+<img width="500" height="259" alt="download"  src="https://github.com/user-attachments/assets/c2efe5a2-e2d3-4a38-ac67-530fb8c6430f" />
+</p>
+
+&nbsp;
+
+ <h2>🚀link </h2> 
+ <p> visit the deployed link to talk with ya friends ! </p>
+ <p>🔗 https://frontend-virid-one-43.vercel.app/</p>
+
+&nbsp;
+
+<h2 align=""> ⭐ Key Features</h2>
 
 - **Seamless Room Creation & Invitations**: Instantly spin up secure chat rooms and invite collaborators with a single shareable link.
 - **Real-Time Communication**: Low-latency messaging powered by WebSockets, so conversations stay synchronized across all participants.
@@ -20,15 +26,20 @@
 
 &nbsp;
 
-## 🛠️ Tech stack
-<p align="center">
+<h2 align=""> 🛠️ Tech stack </h2>
+&nbsp;
+<p align="">
   <a href="https://skillicons.dev">
     <img src="https://skillicons.dev/icons?i=typescript,react,express,nodejs,mongo,tailwind,socket" />
   </a>
 </p>
 
 &nbsp;
-## 🛳️ How to run locally
-1. Clone the repo: ``
+
+<h2>🛳️ How to run locally</h2>
+
+ 1. Clone the repo: https://github.com/Rachna33/pinglet.git
+&nbsp;
+
 2. Open `index.html` in your browser
 
